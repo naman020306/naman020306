@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-two-chi-q9mp5ps8pi.vercel.app">
+  <a href="https://naman020306-portfolio.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF2D55&center=true&vCenter=true&width=700&height=40&lines=Building+full-stack+apps+with+React%2C+Node.js+%26+Python;Currently+learning+Data+Structures+%26+Algorithms;404%3A+Limits+Not+Found;Open+to+internships+%F0%9F%9A%80" alt="Building full-stack apps · Learning DSA · Open to internships" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://portfolio-two-chi-q9mp5ps8pi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff2d55?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://naman020306-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff2d55?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/naman-aba82b345"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/n236/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://codolio.com/profile/N236"><img src="https://img.shields.io/badge/Codolio-1f1f1f?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codolio" /></a>
@@ -72,14 +72,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hazri-student.vercel.app"><img src="https://portfolio-two-chi-q9mp5ps8pi.vercel.app/thumbnails/Hazri.png" alt="Hazri screenshot" /></a>
+      <a href="https://hazri-student.vercel.app"><img src="https://naman020306-portfolio.vercel.app/thumbnails/Hazri.png" alt="Hazri screenshot" /></a>
       <h3>Hazri</h3>
       <p>Smart attendance app for colleges: hour-wise attendance, a 75% planner, an SGPA predictor, proxy-proof QR attendance and timetable import from a photo.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>SQLite</code></p>
       <a href="https://hazri-student.vercel.app">🌐 Live</a> · <a href="https://github.com/naman020306/Hazri">💻 Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://arize-tawny.vercel.app"><img src="https://portfolio-two-chi-q9mp5ps8pi.vercel.app/thumbnails/Arize.jpg" alt="Arize screenshot" /></a>
+      <a href="https://arize-tawny.vercel.app"><img src="https://naman020306-portfolio.vercel.app/thumbnails/Arize.jpg" alt="Arize screenshot" /></a>
       <h3>Arize</h3>
       <p>Free AI fitness coach: counts reps and checks posture through the webcam, an AI trainer chat, and calorie estimates from a food photo. Web app + Android APK.</p>
       <p><code>React</code> <code>Python</code> <code>Django</code> <code>FastAPI</code> <code>MediaPipe</code></p>
